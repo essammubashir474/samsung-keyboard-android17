@@ -57,6 +57,15 @@ Optional: to use "Save screenshots to clipboard", give Samsung Keyboard the Phot
 
 Typing, the clipboard and Keys Cafe do not need network access, so you can block it for these apps if you want. These are Samsung's apps, so their own online features are still inside.
 
+## Support my work
+
+These builds are free. If they help you, you can support my work:
+
+- [Buy me a coffee on Ko-fi](https://ko-fi.com/essam474)
+- [Donate on Liberapay](https://liberapay.com/essam474)
+
+Thank you!
+
 ## Disclaimer
 
 Unofficial. These are modified builds of Samsung apps, signed with a private key, not Samsung's. Not affiliated with or endorsed by Samsung. Use at your own risk.
